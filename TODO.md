@@ -1,3 +1,4 @@
+- bring tel.length to the top of the output
 - warn user before installing dependencies 
 - check dependency versions 
 - rename length file to temp (users get confused)
